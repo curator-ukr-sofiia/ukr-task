@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><title>Лексичні помилки НМТ</title>
+<meta name="claude:search" content="Інтерактивний тренажер лексичних помилок для підготовки до НМТ з української мови. Учень проходить 10 завдань: у кожному шукає лексичну помилку серед чотирьох варіантів, бачить виправлення й пояснення, а потім бачить бал і повторює помилки. Фіолетова сторінка з логотипом znohub і рукописними виправленнями. Квіз, тест, вправа.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Onest:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ead9ff,#190a2b);--sheet:light-dark(#fff,#2a1545);--ink:light-dark(#210b38,#f4eaff);--soft:light-dark(#66507e,#c3aede);--line:light-dark(#d3b8f2,#533379);--v:#7a1fd1;--vt:light-dark(#6d17c0,#cfa2ff);--red:light-dark(#d3123f,#ff7d97);--pale:light-dark(#f4eaff,#371d59)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Onest,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1000px;margin:auto;padding-inline:16px}
+button,input,select{font:inherit;color:inherit;min-height:44px;border-radius:10px}
+button{cursor:pointer;border:0}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+h1,h2,p{margin:0}[hidden]{display:none!important}
+.main{background:var(--v);color:#fff;padding:10px 24px;font-weight:700}
+.alt{background:var(--pale);border:1px solid var(--line);padding:10px 18px;font-weight:500}
+input,select{background:var(--sheet);border:1px solid var(--line);padding:8px 12px}
+.fix{display:inline-block;position:relative;white-space:nowrap}
+.fix s{text-decoration-color:var(--red);text-decoration-thickness:.09em}
+.fix ins{font:700 1.2em/1 Caveat,cursive;color:var(--red);text-decoration:none;margin-left:.25em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--v);color:#fff;padding:26px 0 86px}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:800}
+header p{margin-top:8px;max-width:58ch}
+#logo{display:block;width:150px;height:auto;margin-bottom:22px}
+</style>
+<header><div class="w"><img id="logo" alt="znohub" src="data:image/png;base64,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">
+<h1>Лексичні помилки на НМТ</h1>
+<p>Десять тестових завдань: знайдіть варіант із помилкою.</p></div></header>
+<style>
+#sheet{background:var(--sheet);border-radius:16px;margin-top:-62px;padding:clamp(18px,4vw,38px);min-height:430px}
+.top{display:flex;justify-content:space-between;color:var(--soft);font-size:15px}
+.bar{height:6px;background:var(--pale);border-radius:3px;margin:8px 0 24px;overflow:hidden}.bar i{display:block;height:100%;background:var(--v)}
+h2{font-size:20px;line-height:1.3}
+.op{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--pale);padding:12px 16px;margin-top:10px;font-size:clamp(17px,2.6vw,21px);border:2px solid transparent;color:var(--ink)}
+.op b{color:var(--vt);flex:none}.op>span{flex:1}.op em{font:500 14px Onest,sans-serif;color:var(--soft)}
+.op:disabled{cursor:default}button.op:enabled:hover{border-color:var(--v)}
+.op.key{border-color:var(--v);background:var(--sheet)}.op.bad{border-color:var(--red)}
+.op .fix{white-space:normal}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.fb{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}.fb strong{font-size:19px}
+.score{font-size:clamp(52px,12vw,92px);font-weight:800;line-height:1;color:var(--vt);margin:10px 0}
+.miss{list-style:none;margin:16px 0;padding:0}.miss li{padding:9px 0;border-top:1px solid var(--line);font-size:18px}
+.brag{font-size:20px;font-weight:700;line-height:1.3;margin:14px 0 20px}
+</style>
+<main class="w" style="padding-bottom:40px"><section id="sheet" aria-label="Завдання"></section>
+</main>
+<script>
+{
+// тип | неправильно | правильно | інші варіанти через ; | природний контекст для правильного варіанта | пояснення
+const RAW=`k|заказати букет квітів|замовити букет квітів
+k|являється прикладом|є прикладом
+z|несподіваний сюрприз|сюрприз||приємний сюрприз|Сюрприз — це вже несподіванка.
+z|пам’ятний сувенір|сувенір||сувенір із Карпат|Сувенір — це вже подарунок на згадку.
+z|вільна вакансія|вакансія||вакансія редактора|Вакансія — це вже вільна посада.
+k|вісім років назад|вісім років тому
+p|шкідлива навичка|шкідлива звичка|||Навичка — уміння, набуте вправлянням; звичка — те, що робимо постійно.
+k|ювілейні міроприємства|ювілейні заходи
+k|бувший директор|колишній директор
+z|меморіальний пам’ятник|пам’ятник||пам’ятник Шевченкові|Пам’ятник уже споруджують на чиюсь пам’ять.
+k|на протязі місяця|протягом місяця
+k|здавати іспит|складати іспит|скласти іспит
+p|відкрити вікно|відчинити вікно|||Вікно й двері відчиняють.
+k|багаточисельні дзвінки|численні дзвінки
+p|чисельна група|численна група|||Численний — великий за кількістю; чисельний — пов’язаний із числом.
+k|рішити завдання|виконати завдання
+k|погляди співпадають|погляди збігаються
+k|повиключайте всі електроприлади|повимикайте всі електроприлади
+k|примірники словника присутні в кабінеті|примірники словника є в кабінеті|||Присутніми бувають люди, а не предмети.
+k|прийняти участь|взяти участь|брати участь;узяти участь
+p|освічене перехрестя|освітлене перехрестя|||Освічена — людина з освітою; освітлене — те, на що падає світло.
+k|новий виключатель|новий вимикач
+p|повстали проблеми|постали проблеми|виникли проблеми
+k|діюче законодавство|чинне законодавство
+z|перший дебют|дебют||дебют на сцені|Дебют — це вже перший виступ.
+z|головний лейтмотив|лейтмотив||лейтмотив роману|Лейтмотив — це вже провідний мотив.
+z|дивний парадокс|парадокс||логічний парадокс|Парадокс уже містить щось дивне й несподіване.
+z|передовий авангард|авангард||український авангард|Авангард — це вже передова частина.
+z|тривають дискусії та суперечки|тривають дискусії|тривають суперечки||Дискусія й суперечка тут означають те саме.
+z|життя без засобів масової інформації та масмедіа|життя без масмедіа|життя без засобів масової інформації||Масмедіа — це і є засоби масової інформації.
+p|виключні здібності|виняткові здібності
+k|зустрітися на наступній неділі|зустрітися наступного тижня|||Неділя — день тижня, а не сім днів.
+k|програли завдяки голкіперу|програли через голкіпера|||«Завдяки» вживаємо, коли наслідок добрий.
+k|листати сторінки книги|гортати сторінки книги
+p|відкрити підручник|розгорнути підручник|||Книжку, зошит, підручник розгортають.
+k|відноситися з повагою|ставитися з повагою
+k|оточуюче середовище|навколишнє середовище|довколишнє середовище;довкілля
+k|хватить рюмсати|досить рюмсати
+k|місяці будуть удачними|місяці будуть вдалими|місяці будуть успішними
+k|запросити різних лікарів: від хірургів до реабілітації|запросити різних лікарів: від хірургів до реабілітологів|||Реабілітація — процес, а в переліку мають бути лікарі.
+k|хлопнути дверима|гримнути дверима|грюкнути дверима
+k|паперова салфетка|паперова серветка
+p|чутливі люди|чуйні люди|||Чуйний — уважний до інших; чутливий — той, що гостро реагує.
+p|тактичніше вчинити в ситуації|тактовніше вчинити в ситуації|||Тактовний — від «такт», тактичний — від «тактика».
+k|працювати ціленаправлено|працювати цілеспрямовано
+k|усердна робота|старанна робота|ретельна робота
+k|салон мебелі|салон меблів
+k|кредит під залог|кредит під заставу
+k|домашній уют|домашній затишок
+k|проложив шлях|проклав шлях
+k|уніс вклад у розвиток науки|зробив внесок у розвиток науки
+p|змістова доповідь|змістовна доповідь|||Змістовний — багатий на зміст; змістовий — той, що стосується змісту.
+k|виключення з правил|винятки з правил|виняток із правил
+k|підняті питання|порушені питання|||«Дані» й «виставлені» питання — теж помилка.
+z|переважна прерогатива|прерогатива||прерогатива парламенту|Прерогатива — це вже виняткове право.
+z|захисний імунітет|імунітет||міцний імунітет|Імунітет — це вже захист організму.
+k|не дивлячись на хворобу|незважаючи на хворобу|забувши про хворобу;подолавши хворобу;перемігши хворобу
+k|співставити факти|зіставити факти
+p|тренінги з професіональної орієнтації|тренінги з професійної орієнтації
+k|бутилка молока|пляшка молока
+k|оливкове масло|оливкова олія|||Рослинний продукт — олія.
+k|обідати в столовій|обідати в їдальні
+k|приїхати на слідуючому тижні|приїхати наступного тижня
+k|кожен бажаючий|кожен охочий
+k|справка з місця роботи|довідка з місця роботи
+k|виговор з попередженням|догана з попередженням
+k|більша половина лауреатів|більша частина лауреатів|||Половини завжди рівні.
+k|зустрічаються перешкоди|трапляються перешкоди
+p|призводить до успіху|приводить до успіху|||Призводить — до чогось поганого.
+k|добитися успіху|досягнути успіху|домогтися успіху;досягти успіху
+k|отримання освіти|здобуття освіти|||«Набуття» й «одержання» освіти — теж помилка.
+p|молоко корисливе для організму|молоко корисне для організму|||Корисливий — той, хто шукає вигоди.
+k|давно знати друг друга|давно знати один одного
+p|об’єм інформації|обсяг інформації
+k|спеціаліст по інформаційних технологіях|спеціаліст з інформаційних технологій
+k|презентація по темі|презентація з теми
+k|по дорученню вчителя|за дорученням вчителя
+k|відказуватися від ідеалів|відмовлятися від ідеалів
+z|сервісне обслуговування|обслуговування||обслуговування клієнтів|Сервіс — це і є обслуговування.
+p|гармонічно розвинена індивідуальність|гармонійно розвинена індивідуальність
+k|вилучити користь із ситуації|здобути користь із ситуації
+k|підводити підсумки|підбити підсумки|підбивати підсумки;підсумовувати
+p|енергоефектний спосіб|енергоефективний спосіб|||Ефективний дає результат, ефектний справляє враження.
+k|настроєння системи|налаштування системи
+k|получати сповіщення|отримувати сповіщення
+k|слідити за житлом|пильнувати за житлом|стежити за житлом
+k|не придавати значення|не надавати значення|не надавати ваги;легковажити
+p|відношення з людьми|взаємини з людьми
+k|посторонні люди|сторонні люди
+k|теплі стельки|теплі устілки
+z|майстерний віртуоз|віртуоз||скрипаль-віртуоз|Віртуоз — це вже майстер найвищого рівня.
+k|гречнева каша|гречана каша
+k|смачне блюдо|смачна страва
+z|хронометраж часу|хронометраж||хронометраж фільму|Хронометраж — це вже вимірювання часу.
+k|перевести кошти|переказати кошти
+p|дружній колектив|дружний колектив|||Дружний — згуртований; дружній — приятельський.
+p|особистий склад команди|особовий склад команди
+p|трагедійні ситуації|трагічні ситуації|||Трагедійний — пов’язаний із трагедією як жанром.
+p|правнича держава|правова держава
+z|видозмінена модифікація|модифікація||модифікація моделі|Модифікація — це вже видозміна.
+z|сучасний модерн|модерн||український модерн|«Модерн» походить від слова «сучасний».
+k|вищий учбовий заклад|заклад вищої освіти|навчальний заклад;вищий навчальний заклад
+k|замічати деталі|помічати деталі
+p|дисциплінарність сина чи доньки|дисциплінованість сина чи доньки
+p|діловита атмосфера|ділова атмосфера|||Діловитою буває людина.
+z|багатий олігарх|олігарх|багатій|вплив олігарха|Олігарх — це вже дуже багата людина.
+z|бестселер продажів|бестселер||світовий бестселер|Бестселер — це вже книжка, яку найкраще продають.
+z|маршрут руху|маршрут||маршрут автобуса|Маршрут — це вже шлях руху.
+k|користуватися великим попитом|мати великий попит
+p|пам’ятники архітектури|пам’ятки архітектури|||Пам’ятник — скульптура; пам’ятка — цінний об’єкт спадщини.
+z|налаштувати GPS-систему|налаштувати GPS|||GPS — «система глобального позиціювання».
+z|купити CD-диск|купити CD|купити компакт-диск||CD — це вже «компакт-диск».
+z|зустрічати VIP-персону|зустрічати VIP|||VIP — це вже «дуже важлива персона».
+z|великий мегаполіс|мегаполіс||галасливий мегаполіс|Мегаполіс — це вже величезне місто.
+z|одноосібний монолог|монолог||монолог героя|Монолог — це вже мовлення однієї особи.
+p|земляний фонд|земельний фонд|||Земельний — про землю як угіддя й власність.
+p|земельний уклін|доземний уклін|земний уклін
+p|земний горіх|земляний горіх
+p|утверджувати порядок денний|затверджувати порядок денний
+k|темний угол|темний кут
+k|кісточка для малювання|пензлик для малювання
+p|масляні фарби|олійні фарби
+p|військові конфлікти|воєнні конфлікти|||Воєнний — від «війна», військовий — від «військо».
+k|вчені рахували|вчені вважали|||Рахують числа, а думку вважають.
+k|палкий болільщик|палкий вболівальник|палкий уболівальник
+z|перспектива майбутнього|перспектива||перспектива розвитку|Перспектива — це вже погляд у майбутнє.
+p|бібліотечний абонент|бібліотечний абонемент|||Абонент — людина, абонемент — документ на право користування.
+p|суспільний діяч|громадський діяч
+k|допомога оточуючим|допомога оточенню|допомога близьким
+k|регістрація учасників|реєстрація учасників
+z|у царині цієї області|у царині||у царині науки|Царина — це вже галузь, область.
+p|дзеркало заднього вигляду|дзеркало заднього виду
+k|заключається в тому|полягає в тому`;
+const D=RAW.split('\n').map(l=>{const[c,w,a,alt,ctx,n]=l.split('|');return{c,w,a,alt:alt?alt.split(';'):[],ctx:ctx||a,n:n||''}});
+const by=Object.fromEntries(D.map(d=>[d.w,d]));
+const CAT={z:'Зайве слово',p:'Сплутані слова',k:'Невластиве слово'};
+const $=i=>document.getElementById(i),sheet=$('sheet');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=s=>s.toLowerCase().replace(/[’'ʼ`‘"«».,!?:;()]/g,'').replace(/[–—]/g,'-').trim().split(/\s+/).map(x=>x==='у'?'в':x==='із'||x==='зі'?'з':x).join(' ');
+// редакторська правка: закреслене слово + рукописна заміна
+const mark=d=>{const A=d.w.split(' '),B=d.a.split(' '),L=Array.from({length:A.length+1},()=>Array(B.length+1).fill(0));
+ for(let i=A.length;i--;)for(let j=B.length;j--;)L[i][j]=norm(A[i])===norm(B[j])?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+ let i=0,j=0,o=[],x=[],y=[];const fl=()=>{if(x.length||y.length)o.push('<span class="fix">'+(x.length?'<s>'+esc(x.join(' '))+'</s>':'')+(y.length?'<ins>'+esc(y.join(' '))+'</ins>':'')+'</span>');x=[];y=[]};
+ while(i<A.length||j<B.length){if(i<A.length&&j<B.length&&norm(A[i])===norm(B[j])){fl();o.push(esc(A[i]));i++;j++}else if(j>=B.length||(i<A.length&&L[i+1][j]>=L[i][j+1]))x.push(A[i++]);else y.push(B[j++])}
+ fl();return o.join(' ')};
+const more=d=>(d.alt.length?'Також правильно: '+esc(d.alt.join(', '))+'. ':'')+esc(d.n);
+let P={ok:{},miss:{}};try{const p=JSON.parse(localStorage.getItem('leks-v1'));if(p)P={...P,...p}}catch(e){}
+const save=()=>{try{localStorage.setItem('leks-v1',JSON.stringify(P))}catch(e){}};
+let S;
+// 10 тестових завдань; спершу вислови, які ще не траплялися
+const begin=ids=>{let pool=shuf(ids?ids.map(i=>by[i]):D);
+ if(!ids)pool=shuf(pool.sort((a,b)=>!!P.ok[a.w]-!!P.ok[b.w]).slice(0,10));
+ const q=pool.map(d=>{const t={id:d.w};
+  const u=new Set([d.a,d.ctx]);const o=[];for(const e of shuf(D)){if(e.w!==d.w&&!u.has(e.ctx)&&!u.has(e.a)){o.push(e.ctx);u.add(e.ctx);u.add(e.a)}if(o.length>2)break}t.o=shuf([d.w,...o]);
+  return t});
+ S={v:3,q,i:0,log:[],ph:'ask',pick:''};draw()};
+const put=(ok,v)=>{const id=S.q[S.i].id;S.log.push({id,ok,v:v||''});if(ok){P.ok[id]=1;delete P.miss[id]}else{P.miss[id]=1;delete P.ok[id]}save()};
+const next=()=>{S.i++;S.pick='';S.ph=S.i<S.q.length?'ask':'end';draw(1)};
+function draw(foc){
+ const t=S.q[S.i],d=t&&by[t.id],n=S.q.length,f=S.ph==='fb';let h='';
+ if(S.ph==='end'){const g=S.log.filter(l=>l.ok).length,bad=[...new Set(S.log.filter(l=>!l.ok).map(l=>l.id))];
+  h='<h2 tabindex="-1" id="foc">'+(bad.length?'Ось що варто повторити':'Жодної помилки')+'</h2><div class="score">'+g+' із '+S.log.length+'</div><p class="brag">Роби скрин та хвалися результатами в чаті</p>'+
+  (bad.length?'<ul class="miss">'+bad.map(i=>'<li>'+mark(by[i])+'</li>').join('')+'</ul>':'')+
+  '<div class="row">'+(bad.length?'<button class="main" id="redo">Повторити помилки</button>':'')+'<button class="'+(bad.length?'alt':'main')+'" id="more">Ще 10 завдань</button></div>'}
+ else{h='<div class="top"><span>Завдання '+(S.i+1)+' із '+n+'</span></div><div class="bar"><i style="width:'+(S.i+f)/n*100+'%"></i></div>';
+  h+='<h2>Лексичну помилку допущено у варіанті</h2>'+t.o.map((o,i)=>'<button class="op'+(f?o===t.id?' key':o===S.pick?' bad':'':'')+'" data-o="'+i+'"'+(f?' disabled':'')+'><b>'+'АБВГ'[i]+'</b><span>'+(f&&o===t.id?mark(d):esc(o))+'</span>'+(f&&o===S.pick?'<em>ваш вибір</em>':'')+'</button>').join('');
+  if(f){const l=S.log.at(-1);h+='<div class="fb" role="status"><strong>'+(l.ok?'Правильно':'Неправильно')+'</strong><p>'+CAT[d.c]+'. '+more(d)+'</p>'+'<div class="row"><button class="main" id="nx">'+(S.i+1<n?'Далі':'Результат')+'</button>'+'</div></div>'}}
+ sheet.innerHTML=h;
+ 
+ if(foc){const e=$('nx')||$('sheet').querySelector('.op:enabled')||$('foc');e&&e.focus({preventScroll:!!$('foc')})}
+}
+sheet.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const t=S.q[S.i];
+ if(b.dataset.o){S.pick=t.o[b.dataset.o];put(S.pick===t.id,S.pick);S.ph='fb';draw(1)}
+ else if(b.id==='nx')next();
+ else if(b.id==='redo')begin([...new Set(S.log.filter(l=>!l.ok).map(l=>l.id))]);
+ else if(b.id==='more')begin();
+});
+const hot=window.claude?.hot,start=s=>{if(s?.v===3&&s.q.every(t=>by[t.id])){S=s;draw()}else begin()};
+hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
